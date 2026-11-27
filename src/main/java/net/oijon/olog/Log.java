@@ -10,7 +10,7 @@ import java.time.format.DateTimeFormatter;
 import java.util.Enumeration;
 import java.util.Properties;
 
-//last edit: 8/3/2026 -N3
+//last edit: 11/27/2026 -N3
 
 
 
@@ -28,11 +28,11 @@ public class Log {
 	
 	private static DateTimeFormatter dtf = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
 	private static String RESET = "\u001B[0m";
-	private static String F_DEBUG = "\u001B[97m";
-	private static String F_INFO = "\u001B[96m";
-	private static String F_WARN = "\u001B[30m\u001B[103m";
-	private static String F_ERROR = "\u001B[97m\u001B[101m";
-	private static String F_CRITICAL = "\u001B[1m\u001B[91m\u001B[103m";
+	private static String F_DEBUG = "\u001B[90m";
+	private static String F_INFO = "\u001B[36m";
+	private static String F_WARN = "\u001B[30m\u001B[43m";
+	private static String F_ERROR = "\u001B[37m\u001B[41m";
+	private static String F_CRITICAL = "\u001B[1m\u001B[31m\u001B[43m";
 	
 	public Log(File logdir) {
 		this(logdir.getAbsolutePath());
